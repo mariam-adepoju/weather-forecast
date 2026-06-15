@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather App</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header>
+        <h1>Weather App</h1>
+        <form id="weatherForm" aria-label="Search for a city">
+          <label for="cityInput" class="sr-only">Enter city name</label>
+          <input
+            type="text"
+            id="cityInput"
+            placeholder="Enter city name"
+            aria-required="true"
+            required
+          />
+          <button type="submit">Search</button>
+        </form>
+        <nav id="historyContainer" aria-label="Recent searches"></nav>
+      </header>
+      <section id="weatherDisplay" class="weatherDisplay hidden">
+        <div class="hero">
+          <div id="weatherIcon" class="icon-animation"></div>
+          <h2 id="cityName">--</h2>
+          <p id="tempDisplay">--°C</p>
+          <p id="desc">--</p>
+          <button id="unitToggle">Switch to °F</button>
+        </div>
+        <div class="stats-row">
+          <div>
+            <p>Humidity</p>
+            <strong id="humidity">--%</strong>
+          </div>
+          <div>
+            <p>Wind</p>
+            <strong id="wind">-- km/h</strong>
+          </div>
+          <div>
+            <p>UV Index</p>
+            <strong id="uv">--</strong>
+          </div>
+        </div>
+        <div class="forecast">
+          <h3>5-DAY FORECAST</h3>
+          <div id="forecastGrid"></div>
+        </div>
+      </section>
+      <p id="errorMsg" class="error"></p>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
