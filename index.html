@@ -8,8 +8,10 @@
   </head>
   <body>
     <main class="container">
+      <!-- header -->
       <header>
         <h1>Weather App</h1>
+        <!-- search -->
         <form id="weatherForm" aria-label="Search for a city">
           <label for="cityInput" class="sr-only">Enter city name</label>
           <input
@@ -21,9 +23,12 @@
           />
           <button type="submit">Search</button>
         </form>
+        <!-- search history -->
         <nav id="historyContainer" aria-label="Recent searches"></nav>
       </header>
+      <!-- weather display -->
       <section id="weatherDisplay" class="weatherDisplay hidden">
+        <!-- current weather info -->
         <div class="hero">
           <div id="weatherIcon" class="icon-animation"></div>
           <h2 id="cityName">--</h2>
@@ -31,6 +36,7 @@
           <p id="desc">--</p>
           <button id="unitToggle">Switch to °F</button>
         </div>
+        <!-- weather stats -->
         <div class="stats-row">
           <div>
             <p>Humidity</p>
@@ -45,6 +51,7 @@
             <strong id="uv">--</strong>
           </div>
         </div>
+        <!-- 5 days forecast -->
         <div class="forecast">
           <h3>5-DAY FORECAST</h3>
           <div id="forecastGrid"></div>

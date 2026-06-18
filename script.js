@@ -173,7 +173,7 @@ elements.unitToggle.addEventListener("click", () => {
     renderForecastGrid();
 });
 // on page load, render search history and attempt to get user's location to show local weather
-window.addEventListener("DOMContentLoaded", () => {
+document.addEventListener("DOMContentLoaded", () => {
     renderHistory();
     if (!navigator.onLine) {
         showError("No internet connection.");

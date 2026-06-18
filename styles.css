@@ -1,3 +1,4 @@
+/* Base Styles */
 * {
   margin: 0;
   padding: 0;
@@ -12,6 +13,7 @@ body {
   min-height: 100dvh;
   background: #f4f4f4;
 }
+/* App Container */
 .container {
   width: 100%;
   max-width: 400px;
@@ -19,6 +21,7 @@ body {
   border-radius: 16px;
   min-height: 80dvh;
 }
+/* Header */
 header h1 {
   background: #1a3c5e;
   border-top-left-radius: 16px;
@@ -27,12 +30,14 @@ header h1 {
   padding: 20px;
   color: white;
 }
+/* Search Form */
 header #weatherForm {
   padding: 10px 20px;
   display: flex;
   justify-content: center;
   gap: 5px;
 }
+/* Screen Reader Only */
 .sr-only {
   position: absolute;
   width: 1px;
@@ -54,6 +59,7 @@ header #weatherForm {
   outline: none;
   border-color: #2e86ab;
 }
+/* Button Styles */
 button {
   color: #1a3c5e;
   padding: 10px;
@@ -65,6 +71,7 @@ button {
 button:hover {
   opacity: 0.7;
 }
+/* Search Form Button */
 #weatherForm button {
   flex: 1;
   background: #2e86ab;
@@ -73,6 +80,7 @@ button:hover {
 #weatherForm button:hover {
   background-color: #1e5d78;
 }
+/* Search History */
 #historyContainer {
   display: flex;
   flex-wrap: wrap;
@@ -80,6 +88,17 @@ button:hover {
   padding: 0 20px;
   justify-content: center;
 }
+/* Weather Display */
+.weatherDisplay {
+  display: flex;
+  gap: 20px;
+  flex-direction: column;
+  padding: 20px;
+}
+.hidden {
+  display: none;
+}
+/* Current Weather Info */
 .hero {
   display: flex;
   flex-direction: column;
@@ -94,9 +113,7 @@ button:hover {
   font-size: 4rem;
   font-weight: bold;
 }
-section {
-  padding: 20px;
-}
+/* Weather Stats */
 .stats-row {
   display: flex;
   justify-content: space-between;
@@ -119,6 +136,7 @@ section {
 .stats-row div:last-child {
   border-right: none;
 }
+/* 5-Day Forecast */
 .forecast h3 {
   color: #666;
   margin-bottom: 10px;
@@ -148,7 +166,6 @@ section {
 .forecast-icon {
   font-size: 1.4rem;
 }
-
 .forecast-temp strong {
   display: block;
 }
@@ -160,15 +177,7 @@ section {
   text-align: center;
   margin-top: 20px;
 }
-.weatherDisplay {
-  display: flex;
-  gap: 20px;
-  flex-direction: column;
-}
-.hidden {
-  display: none;
-}
-/* Bonus: Animation */
+/* Icon Animation */
 .icon-animation {
   font-size: 3rem;
   animation: rotate 5s ease-in-out infinite;
@@ -187,6 +196,7 @@ section {
     transform: rotate(0deg);
   }
 }
+/* media query for small screens */
 @media (max-width: 480px) {
   .container {
     max-width: 100%;
